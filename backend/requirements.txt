@@ -1,0 +1,26 @@
+# Backend dependencies for Last-Minute Life Saver
+
+# Web framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+python-multipart==0.0.6
+
+# Google AI
+google-generativeai==0.3.2
+
+# Data validation
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# CORS support
+python-dotenv==1.0.0
+
+# HTTP client for testing
+httpx==0.26.0
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.21.1
+
+# Utilities
+python-dateutil==2.8.2
